@@ -1,9 +1,23 @@
-import { ArrowRight, PieChart, Users, Award } from "lucide-react";
+import { ArrowRight, ExternalLink, Users, Award } from "lucide-react";
 import { Link } from "wouter";
 import { Reveal } from "../ui/Reveal";
 
+interface IndustryLink {
+  label: string;
+  href: string;
+}
+
+interface IndustryItem {
+  id: string;
+  logo: string;
+  title: string;
+  desc: string;
+  path?: string;
+  links?: IndustryLink[];
+}
+
 export function IndustriesSection() {
-  const industries = [
+  const industries: IndustryItem[] = [
     {
       id: "01",
       logo: "/images/brand/pewpl-logo.png",
@@ -24,6 +38,16 @@ export function IndustriesSection() {
       title: "MITALI TRANSFORMERS & SWITCHGEAR PVT. LTD.",
       desc: "Mitali Transformers & Switchgear Pvt Ltd. is an Indian based Electrical Equipment Manufacturing company. MTSGPL was established in 2010 and is now having well established state-of-art manufacturing facility.",
       path: "/mitali-transformers"
+    },
+    {
+      id: "04",
+      logo: "/images/brand/adventure-hotels-logo.png",
+      title: "THE ADVENTURE HOTELS & RESORTS",
+      desc: "A hospitality venture of Pabitra Groups offering premium hotel stays, convention venues, and resort experiences built around warm service and comfort.",
+      links: [
+        { label: "Hotel", href: "https://theadventurehotels.com/" },
+        { label: "Resort", href: "https://theadventurehotels.com/adventure-convention-and-resort.html" }
+      ]
     }
   ];
 
@@ -62,7 +86,7 @@ export function IndustriesSection() {
                     <Users size={22} />
                   </div>
                   <div>
-                    <div className="font-bold text-[22px] text-gray-900 leading-none">3+</div>
+                    <div className="font-bold text-[22px] text-gray-900 leading-none">4+</div>
                     <div className="text-[11px] text-gray-700 font-medium mt-1 uppercase tracking-wider font-semibold">Group Companies</div>
                   </div>
                </div>
@@ -85,7 +109,7 @@ export function IndustriesSection() {
           <div className="xl:col-span-7 flex flex-col gap-6 relative z-10 pt-10 xl:pt-0">
             {industries.map((ind, idx) => (
               <Reveal key={ind.id} delay={idx * 0.1}>
-              <div className="bg-white rounded-[24px] p-6 shadow-md border border-gray-200 flex flex-col sm:flex-row gap-6 transition-transform hover:-translate-y-1 hover:shadow-lg duration-300">
+              <div className="group bg-white rounded-[24px] p-6 shadow-md border border-gray-200 flex flex-col sm:flex-row gap-6 transition-transform hover:-translate-y-1 hover:shadow-lg duration-300">
                 
                 {/* Logo Box */}
                 <div className="flex-shrink-0 w-full sm:w-[140px] h-[140px] bg-[#fff7ed] rounded-[18px] flex items-center justify-center p-5">
@@ -102,14 +126,45 @@ export function IndustriesSection() {
                   <p className="text-gray-700 font-medium text-[13px] leading-relaxed line-clamp-3">
                     {ind.desc}
                   </p>
+                  {ind.links && (
+                    <div className="flex flex-wrap items-center gap-2.5 mt-3.5">
+                      {ind.links.map((ext) => (
+                        <a
+                          key={ext.label}
+                          href={ext.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#fff7ed] text-[#ea580c] border border-orange-200 hover:bg-[#f97316] hover:text-white hover:border-[#f97316] transition-colors"
+                        >
+                          <span>{ext.label}</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </div>
 
                 {/* Right Action Column */}
                 <div className="flex-shrink-0 flex sm:flex-col items-center justify-between sm:justify-center gap-4 sm:w-20 sm:border-l border-gray-50 sm:pl-4 mt-4 sm:mt-0 pt-4 sm:pt-0 border-t sm:border-t-0">
-
-                  <Link href={ind.path} className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-[#f97316] shadow-[0_4px_15px_-3px_rgba(249,115,22,0.2)] group-hover:bg-[#f97316] group-hover:text-white transition-all duration-300">
-                    <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
+                  {ind.path ? (
+                    <Link
+                      href={ind.path}
+                      aria-label={`Explore ${ind.title}`}
+                      className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-[#f97316] shadow-[0_4px_15px_-3px_rgba(249,115,22,0.2)] group-hover:bg-[#f97316] group-hover:text-white transition-all duration-300"
+                    >
+                      <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
+                    </Link>
+                  ) : (
+                    <a
+                      href={ind.links?.[0]?.href ?? "#"}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Visit ${ind.title}`}
+                      className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-[#f97316] shadow-[0_4px_15px_-3px_rgba(249,115,22,0.2)] group-hover:bg-[#f97316] group-hover:text-white transition-all duration-300"
+                    >
+                      <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
+                    </a>
+                  )}
                 </div>
                 
               </div>
