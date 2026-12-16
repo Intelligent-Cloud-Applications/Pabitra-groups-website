@@ -234,6 +234,27 @@ export function Footer() {
           </div>
         </div>
       </div>
+
+      {/* Bottom Credit / Watermark Bar */}
+      <div className="bg-[#070c18] py-4 relative z-10 border-t border-gray-800/80">
+        <div className="container mx-auto max-w-7xl px-5 sm:px-6">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-center text-xs text-gray-400 leading-relaxed">
+            <p>&copy; {new Date().getFullYear()} Pabitra Groups. All rights reserved.</p>
+            <p>
+              Crafted by{" "}
+              <a
+                href="https://tekkzy.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#f97316] hover:text-orange-400 font-semibold underline-offset-4 hover:underline transition-colors"
+              >
+                Tekkzy
+              </a>{" "}
+              — AI-Powered Intelligent Cloud Solutions
+            </p>
+          </div>
+        </div>
+      </div>
     </footer>
   );
 }
