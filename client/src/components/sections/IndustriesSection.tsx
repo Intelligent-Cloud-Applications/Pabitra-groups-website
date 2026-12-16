@@ -1,0 +1,124 @@
+import { ArrowRight, PieChart, Users, Award } from "lucide-react";
+import { Link } from "wouter";
+import { Reveal } from "../ui/Reveal";
+
+export function IndustriesSection() {
+  const industries = [
+    {
+      id: "01",
+      logo: "/pewpl.png",
+      title: "PABITRA ELECTRICAL WORKSHOP",
+      desc: "Pabitra Electrical Works Pvt. Ltd has its own EPC Division providing complete solution on Turn Key Basis to Power Infrastructure Projects right from conceptualizing, planning, designing to execution.",
+      path: "/pabitra-electrical-workshop"
+    },
+    {
+      id: "02",
+      logo: "/sonali.png",
+      title: "SONALI INDUSTRIES",
+      desc: "Sonali Industries, is an ISO 9001:2015 Certified company, We are manufacturing PSC Poles. We have employed skilled and genius technical personnel to design customized Products as per client requirements.",
+      path: "/sonali-industries"
+    },
+    {
+      id: "03",
+      logo: "/mitali.png",
+      title: "MITALI TRANSFORMERS & SWITCHGEAR PVT. LTD.",
+      desc: "Mitali Transformers & Switchgear Pvt Ltd. is an Indian based Electrical Equipment Manufacturing company. MTSGPL was established in 2010 and is now having well established state-of-art manufacturing facility.",
+      path: "/mitali-transformers"
+    }
+  ];
+
+  return (
+    <section id="industries" className="py-24 relative overflow-hidden bg-[#fcfbf9]">
+      {/* Background dotted grid */}
+      <div className="absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:32px_32px] opacity-70 z-0"></div>
+      
+      <div className="container relative z-10">
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          {/* Left Column: Text & Stats */}
+          <Reveal className="xl:col-span-5 flex flex-col justify-center h-full pt-10">
+            <div className="mb-2 flex items-center gap-4">
+              <div className="w-8 h-px bg-[#f97316]"></div>
+              <span className="text-[#f97316] font-bold tracking-widest text-xs uppercase">OUR GROUP</span>
+            </div>
+            
+            <h2 className="text-[3.5rem] md:text-7xl font-extrabold text-[#f97316] leading-[1.1] mb-6 tracking-tight">
+              Our<br/>Industries
+            </h2>
+            
+            <div className="flex gap-2 mb-8">
+               <div className="w-12 h-1 bg-[#f97316] rounded-full"></div>
+               <div className="w-3 h-1 bg-[#f97316] rounded-full"></div>
+            </div>
+            
+            <p className="text-gray-800 font-medium text-[15px] leading-relaxed mb-10 max-w-md">
+              Driven by expertise. Powered by innovation. Delivering end-to-end electrical solutions that build a stronger tomorrow.
+            </p>
+            
+            {/* Floating Stats Card */}
+            <div className="mt-10 lg:mt-16 bg-white rounded-2xl shadow-[0_12px_40px_rgb(0,0,0,0.06)] p-7 inline-flex flex-col sm:flex-row gap-8 max-w-max border border-gray-100 relative">
+               <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 bg-orange-50 text-[#f97316] rounded-full flex items-center justify-center">
+                    <Users size={22} />
+                  </div>
+                  <div>
+                    <div className="font-bold text-[22px] text-gray-900 leading-none">3+</div>
+                    <div className="text-[11px] text-gray-700 font-medium mt-1 uppercase tracking-wider font-semibold">Group Companies</div>
+                  </div>
+               </div>
+               
+               <div className="hidden sm:block w-px h-12 bg-gray-100 self-center"></div>
+               
+               <div className="flex items-center gap-4 pr-4">
+                  <div className="w-12 h-12 bg-orange-50 text-[#f97316] rounded-full flex items-center justify-center">
+                    <Award size={22} />
+                  </div>
+                  <div>
+                    <div className="font-bold text-[22px] text-gray-900 leading-none">10+</div>
+                    <div className="text-[11px] text-gray-700 font-medium mt-1 uppercase tracking-wider font-semibold">Years of Excellence</div>
+                  </div>
+               </div>
+            </div>
+          </Reveal>
+
+          {/* Right Column: Cards */}
+          <div className="xl:col-span-7 flex flex-col gap-6 relative z-10 pt-10 xl:pt-0">
+            {industries.map((ind, idx) => (
+              <Reveal key={ind.id} delay={idx * 0.1}>
+              <div className="bg-white rounded-[24px] p-6 shadow-md border border-gray-200 flex flex-col sm:flex-row gap-6 transition-transform hover:-translate-y-1 hover:shadow-lg duration-300">
+                
+                {/* Logo Box */}
+                <div className="flex-shrink-0 w-full sm:w-[140px] h-[140px] bg-[#fff7ed] rounded-[18px] flex items-center justify-center p-5">
+                  <img src={ind.logo} alt={ind.title} className="max-w-full max-h-full object-contain mix-blend-multiply" />
+                </div>
+                
+                {/* Center Content */}
+                <div className="flex-grow flex flex-col justify-center">
+                  <div className="flex items-center gap-3 mb-2">
+                    <span className="text-[#f97316] font-bold text-lg">{ind.id}</span>
+                    <div className="w-6 h-[2px] bg-orange-300 rounded-full"></div>
+                  </div>
+                  <h3 className="font-bold text-gray-900 text-[15px] mb-2 tracking-wide uppercase">{ind.title}</h3>
+                  <p className="text-gray-700 font-medium text-[13px] leading-relaxed line-clamp-3">
+                    {ind.desc}
+                  </p>
+                </div>
+
+                {/* Right Action Column */}
+                <div className="flex-shrink-0 flex sm:flex-col items-center justify-between sm:justify-center gap-4 sm:w-20 sm:border-l border-gray-50 sm:pl-4 mt-4 sm:mt-0 pt-4 sm:pt-0 border-t sm:border-t-0">
+
+                  <Link href={ind.path} className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-[#f97316] shadow-[0_4px_15px_-3px_rgba(249,115,22,0.2)] group-hover:bg-[#f97316] group-hover:text-white transition-all duration-300">
+                    <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
+                  </Link>
+                </div>
+                
+              </div>
+              </Reveal>
+            ))}
+          </div>
+
+        </div>
+      </div>
+    </section>
+  );
+}
