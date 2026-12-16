@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, Users, Award, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ExternalLink, Users, Award, Zap, Settings, ShieldCheck, Building2 } from "lucide-react";
 import { Link } from "wouter";
 import { Reveal } from "../ui/Reveal";
 
@@ -55,6 +55,18 @@ export function IndustriesSection() {
     <section id="industries" className="py-24 relative overflow-hidden bg-[#fcfbf9]">
       {/* Background dotted grid */}
       <div className="absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:32px_32px] opacity-70 z-0"></div>
+
+      {/* Diagonal Brand Watermark */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none select-none absolute inset-0 z-0 flex items-center justify-center xl:justify-start overflow-hidden"
+      >
+        <img
+          src="/images/brand/favicon.png"
+          alt=""
+          className="w-[360px] sm:w-[480px] xl:w-[580px] xl:ml-8 opacity-[0.055] -rotate-[18deg] object-contain"
+        />
+      </div>
       
       <div className="container relative z-10">
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-12 lg:gap-10 items-stretch">
@@ -86,16 +98,18 @@ export function IndustriesSection() {
               </div>
 
               {/* Division Highlights */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8 max-w-lg">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4 border-t border-gray-200/80 pt-6 mb-8 max-w-lg">
                 {[
-                  "Turnkey EPC & Substations",
-                  "Transformers & Switchgear",
-                  "ISO 9001:2015 PSC Poles",
-                  "Hotels, Conventions & Resorts"
-                ].map((item) => (
-                  <div key={item} className="flex items-center gap-2.5 bg-white/80 border border-gray-200/80 rounded-xl px-3.5 py-2.5 shadow-xs">
-                    <CheckCircle2 size={16} className="text-[#f97316] shrink-0" />
-                    <span className="text-xs font-bold text-gray-800 tracking-wide">{item}</span>
+                  { label: "Turnkey EPC & Substations", icon: Zap },
+                  { label: "Transformers & Switchgear", icon: Settings },
+                  { label: "ISO 9001:2015 PSC Poles", icon: ShieldCheck },
+                  { label: "Hotels, Conventions & Resorts", icon: Building2 }
+                ].map(({ label, icon: Icon }) => (
+                  <div key={label} className="flex items-center gap-3">
+                    <div className="w-8 h-8 rounded-lg bg-orange-50 text-[#f97316] flex items-center justify-center shrink-0">
+                      <Icon size={15} />
+                    </div>
+                    <span className="text-xs font-bold text-gray-800 tracking-wide leading-snug">{label}</span>
                   </div>
                 ))}
               </div>
