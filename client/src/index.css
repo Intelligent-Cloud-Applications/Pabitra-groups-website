@@ -86,7 +86,7 @@
 
 .hero-section { position: relative; min-height: 760px; color: var(--white); background: var(--navy); isolation: isolate; }
 .hero-image, .hero-scrim, .hero-grid { position: absolute; inset: 0; }
-.hero-image { z-index: -3; background: url("/hero-image.png") center / cover no-repeat; animation: hero-drift 18s ease-in-out infinite alternate; }
+.hero-image { z-index: -3; background: url("/images/hero/home-1.png") center / cover no-repeat; animation: hero-drift 18s ease-in-out infinite alternate; }
 .hero-scrim { z-index: -2; background: linear-gradient(90deg, rgba(7,19,33,.98) 0%, rgba(7,19,33,.91) 35%, rgba(7,19,33,.34) 70%, rgba(7,19,33,.38) 100%), linear-gradient(0deg, rgba(7,19,33,.68) 0%, transparent 35%); }
 .hero-grid { z-index: -1; opacity: .22; background-image: linear-gradient(rgba(255,255,255,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.09) 1px, transparent 1px); background-size: 80px 80px; mask-image: linear-gradient(90deg, black, transparent 80%); }
 .hero-content { position: relative; display: flex; align-items: center; justify-content: space-between; min-height: 680px; padding-top: 130px; }

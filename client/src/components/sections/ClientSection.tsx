@@ -1,11 +1,11 @@
 const clients = [
-  { name: "OLIC", logo: "/clients/imgi_10_logo-olic-119x119_120_220.jpg" },
-  { name: "CESU", logo: "/clients/imgi_11_logo-cesu-120x120_120_220.png" },
-  { name: "WESCO", logo: "/clients/imgi_9_logo-wesco2-120x120_120_220.png" },
-  { name: "OSWHC", logo: "/clients/imgi_8_logo-OSWHC-120x120_120_220.jpg" },
-  { name: "Client", logo: "/clients/imgi_12_hh_120_220.jpg" },
-  { name: "Client", logo: "/clients/imgi_13_ll_120_220.jpg" },
-  { name: "Client", logo: "/clients/imgi_7_logo-olic_120_220.jpg" },
+  { name: "OLIC", logo: "/images/clients/olic.jpg" },
+  { name: "CESU", logo: "/images/clients/cesu.png" },
+  { name: "WESCO", logo: "/images/clients/wesco.png" },
+  { name: "OSWHC", logo: "/images/clients/oswhc.jpg" },
+  { name: "Client", logo: "/images/clients/client-hh.jpg" },
+  { name: "Client", logo: "/images/clients/client-ll.jpg" },
+  { name: "Client", logo: "/images/clients/olic-badge.jpg" },
 ];
 
 export function ClientSection() {

@@ -6,21 +6,21 @@ export function IndustriesSection() {
   const industries = [
     {
       id: "01",
-      logo: "/pewpl.png",
+      logo: "/images/brand/pewpl-logo.png",
       title: "PABITRA ELECTRICAL WORKSHOP",
       desc: "Pabitra Electrical Works Pvt. Ltd has its own EPC Division providing complete solution on Turn Key Basis to Power Infrastructure Projects right from conceptualizing, planning, designing to execution.",
       path: "/pabitra-electrical-workshop"
     },
     {
       id: "02",
-      logo: "/sonali.png",
+      logo: "/images/brand/sonali-logo.png",
       title: "SONALI INDUSTRIES",
       desc: "Sonali Industries, is an ISO 9001:2015 Certified company, We are manufacturing PSC Poles. We have employed skilled and genius technical personnel to design customized Products as per client requirements.",
       path: "/sonali-industries"
     },
     {
       id: "03",
-      logo: "/mitali.png",
+      logo: "/images/brand/mitali-logo.png",
       title: "MITALI TRANSFORMERS & SWITCHGEAR PVT. LTD.",
       desc: "Mitali Transformers & Switchgear Pvt Ltd. is an Indian based Electrical Equipment Manufacturing company. MTSGPL was established in 2010 and is now having well established state-of-art manufacturing facility.",
       path: "/mitali-transformers"

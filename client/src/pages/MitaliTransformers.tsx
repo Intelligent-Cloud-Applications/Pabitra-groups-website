@@ -28,9 +28,9 @@ export default function MitaliTransformers() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const heroSlides = [
-    "/mitali-hero.png",
-    "/mitali-hero-2.png",
-    "/mitali-hero-3.png",
+    "/images/hero/mitali-1.png",
+    "/images/hero/mitali-2.png",
+    "/images/hero/mitali-3.png",
   ];
 
   useEffect(() => {
@@ -66,7 +66,7 @@ export default function MitaliTransformers() {
       <div className="bg-gradient-to-r from-[#1a0a00] via-[#2d1810] to-[#0a1121] pt-[130px] pb-16 px-6 relative overflow-hidden">
         <div className="absolute inset-0 opacity-25">
           <img
-            src="/mitali-hero-3.png"
+            src="/images/hero/mitali-3.png"
             alt="Mitali Transformer & Switchgear"
             className="w-full h-full object-cover"
           />
@@ -89,7 +89,7 @@ export default function MitaliTransformers() {
               <span className="text-[#f97316]">Mitali Transformer & Switchgear</span>
             </div>
           </div>
-          <img src="/mitali.png" alt="Mitali Logo" className="hidden md:block h-16 lg:h-20 object-contain opacity-90 self-end" />
+          <img src="/images/brand/mitali-logo.png" alt="Mitali Logo" className="hidden md:block h-16 lg:h-20 object-contain opacity-90 self-end" />
         </div>
       </div>
 
@@ -728,7 +728,7 @@ export default function MitaliTransformers() {
                       className="break-inside-avoid rounded-2xl overflow-hidden border border-gray-100 hover:shadow-xl hover:border-orange-100 transition-all group"
                     >
                       <img
-                        src={`/mitali-gallery/${img}`}
+                        src={`/images/gallery/mitali/${img}`}
                         alt={`Mitali Industries Gallery ${idx + 1}`}
                         className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700"
                       />

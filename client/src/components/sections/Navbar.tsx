@@ -65,7 +65,7 @@ export function Navbar({ showSplash = false }: NavbarProps) {
               <motion.img 
                 layoutId="brand-logo" 
                 transition={{ layout: { type: "spring", bounce: 0.05, duration: 1.1 } }}
-                src="/logo-2.0.png" 
+                src="/images/brand/pabitra-groups-logo.png" 
                 alt="Pabitra Groups — ISO 9001:2015 Certified Company" 
                 className="h-16 w-auto object-contain rounded-sm" 
               />

@@ -70,7 +70,7 @@ export default function SonaliIndustries() {
       <div className="bg-gradient-to-r from-[#1a0a00] via-[#2d1810] to-[#0a1121] pt-[130px] pb-16 px-6 relative overflow-hidden">
         <div className="absolute inset-0 opacity-25">
           <img
-            src="/sonali-hero-image.png"
+            src="/images/hero/sonali-1.png"
             alt="Sonali Industries"
             className="w-full h-full object-cover"
           />
@@ -93,7 +93,7 @@ export default function SonaliIndustries() {
               <span className="text-[#f97316]">Sonali Industries</span>
             </div>
           </div>
-          <img src="/sonali.png" alt="Sonali Industries" className="hidden md:block h-16 lg:h-20 object-contain opacity-90 self-end" />
+          <img src="/images/brand/sonali-logo.png" alt="Sonali Industries" className="hidden md:block h-16 lg:h-20 object-contain opacity-90 self-end" />
         </div>
       </div>
 
@@ -217,7 +217,7 @@ export default function SonaliIndustries() {
                 {/* Hero Image */}
                 <div className="relative w-full h-[450px] lg:h-[500px] rounded-2xl overflow-hidden shadow-xl mb-12">
                   <img
-                    src="/sonali-hero-image.png"
+                    src="/images/hero/sonali-1.png"
                     alt="Sonali Industries"
                     className="w-full h-full object-cover"
                   />
@@ -1408,22 +1408,22 @@ export default function SonaliIndustries() {
 
                 <div className="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
                   {[
-                    "/sonali-gallery/sonali-prdct1.jpg",
-                    "/sonali-gallery/sonali-prdct2.jpg",
-                    "/sonali-gallery/sonali-prdct5.jpg",
-                    "/sonali-gallery/sonali-prdct6.jpg",
-                    "/sonali-gallery/sonali-prdct9.jpg",
-                    "/sonali-gallery/thumbs_IMAG0701.jpg",
-                    "/sonali-gallery/thumbs_IMAG0705.jpg",
-                    "/sonali-gallery/thumbs_IMAG0706-1.jpg",
-                    "/sonali-gallery/thumbs_IMAG0706.jpg",
-                    "/sonali-gallery/thumbs_gallery1.jpg",
-                    "/sonali-gallery/thumbs_gallery2.jpg",
-                    "/sonali-gallery/thumbs_gallery3.jpg",
-                    "/sonali-gallery/thumbs_gallery4.jpg",
-                    "/sonali-gallery/thumbs_gallery5.jpg",
-                    "/sonali-gallery/thumbs_work-pabitra7.jpg",
-                    "/sonali-gallery/thumbs_work-pabitra9.jpg",
+                    "/images/gallery/sonali/sonali-prdct1.jpg",
+                    "/images/gallery/sonali/sonali-prdct2.jpg",
+                    "/images/gallery/sonali/sonali-prdct5.jpg",
+                    "/images/gallery/sonali/sonali-prdct6.jpg",
+                    "/images/gallery/sonali/sonali-prdct9.jpg",
+                    "/images/gallery/sonali/thumbs_IMAG0701.jpg",
+                    "/images/gallery/sonali/thumbs_IMAG0705.jpg",
+                    "/images/gallery/sonali/thumbs_IMAG0706-1.jpg",
+                    "/images/gallery/sonali/thumbs_IMAG0706.jpg",
+                    "/images/gallery/sonali/thumbs_gallery1.jpg",
+                    "/images/gallery/sonali/thumbs_gallery2.jpg",
+                    "/images/gallery/sonali/thumbs_gallery3.jpg",
+                    "/images/gallery/sonali/thumbs_gallery4.jpg",
+                    "/images/gallery/sonali/thumbs_gallery5.jpg",
+                    "/images/gallery/sonali/thumbs_work-pabitra7.jpg",
+                    "/images/gallery/sonali/thumbs_work-pabitra9.jpg",
                   ].map((src, idx) => (
                     <div
                       key={idx}

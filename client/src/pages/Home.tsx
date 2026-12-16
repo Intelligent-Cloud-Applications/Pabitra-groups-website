@@ -79,7 +79,12 @@ export default function Home() {
   const [showEnquiry, setShowEnquiry] = useState(false);
   const [sent, setSent] = useState(false);
   const [currentHero, setCurrentHero] = useState(0);
-  const heroImages = ["/hero-image.png", "/hero-image-2.png", "/hero-image-3.png", "/hero-image-4.png"];
+  const heroImages = [
+    "/images/hero/home-1.png",
+    "/images/hero/home-2.png",
+    "/images/hero/home-3.png",
+    "/images/hero/home-4.png",
+  ];
 
   useEffect(() => {
     const timer = setTimeout(() => setShowSplash(false), 2000);
@@ -140,7 +145,7 @@ export default function Home() {
                 ease: [0.22, 1, 0.36, 1],
                 layout: { type: "spring", bounce: 0.05, duration: 1.1 }
               }}
-              src="/logo-2.0.png" 
+              src="/images/brand/pabitra-groups-logo.png" 
               alt="Pabitra Groups — ISO 9001:2015 Certified Company" 
               className="h-32 sm:h-48 w-auto object-contain"
             />

@@ -16,7 +16,7 @@ export function FeatureSection() {
             {/* Main Image Container */}
             <div className="relative z-0 rounded-tl-[80px] rounded-br-md rounded-bl-md rounded-tr-md overflow-hidden border-[3px] border-white shadow-xl">
               <img 
-                src="/transformers.png" 
+                src="/images/sections/transformers.png" 
                 alt="Transformers at a power station" 
                 className="w-full h-auto object-cover aspect-[4/5] sm:aspect-[4/3] xl:aspect-[4/5]"
               />

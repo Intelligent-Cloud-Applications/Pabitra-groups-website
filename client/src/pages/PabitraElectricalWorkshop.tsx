@@ -43,10 +43,10 @@ export default function PabitraElectricalWorkshop() {
   const [activeTab, setActiveTab] = useState("ABOUT US");
   const [currentSlide, setCurrentSlide] = useState(0);
   const heroImages = [
-    "/hero-image.png",
-    "/hero-image-2.png",
-    "/hero-image-3.png",
-    "/hero-image-4.png"
+    "/images/hero/home-1.png",
+    "/images/hero/home-2.png",
+    "/images/hero/home-3.png",
+    "/images/hero/home-4.png"
   ];
 
   useEffect(() => {
@@ -100,7 +100,7 @@ export default function PabitraElectricalWorkshop() {
       {/* Small Hero Section (kept per request) */}
       <div className="bg-gradient-to-r from-[#1a0a00] via-[#2d1810] to-[#0a1121] pt-[130px] pb-16 px-6 relative overflow-hidden">
         <div className="absolute inset-0 opacity-25">
-          <img src="/hero-image.png" alt="Hero background" className="w-full h-full object-cover" />
+          <img src="/images/hero/home-1.png" alt="Hero background" className="w-full h-full object-cover" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-r from-[#1a0a00]/95 via-[#f97316]/20 to-[#0a1121]/90"></div>
         <div className="container mx-auto relative z-10 flex items-center justify-between">
@@ -112,7 +112,7 @@ export default function PabitraElectricalWorkshop() {
               <span className="text-[#f97316]">Pabitra Electrical Workshop</span>
             </div>
           </div>
-          <img src="/pewpl.png" alt="Pabitra Logo" className="hidden md:block h-16 lg:h-20 object-contain opacity-90 self-end" />
+          <img src="/images/brand/pewpl-logo.png" alt="Pabitra Logo" className="hidden md:block h-16 lg:h-20 object-contain opacity-90 self-end" />
         </div>
       </div>
       
@@ -933,24 +933,24 @@ export default function PabitraElectricalWorkshop() {
                 <div className="w-12 h-1 bg-[#f97316] mb-12"></div>
                 <div className="columns-1 md:columns-2 gap-4 space-y-4">
                   {[
-                    "/gallery/thumbs_IMAG0435.jpg",
-                    "/gallery/thumbs_IMAG0437.jpg",
-                    "/gallery/thumbs_IMAG0702.jpg",
-                    "/gallery/thumbs_IMAG0705.jpg",
-                    "/gallery/thumbs_IMAG0706-2.jpg",
-                    "/gallery/thumbs_IMAG0706.jpg",
-                    "/gallery/thumbs_IMG-20180109-WA0000.jpg",
-                    "/gallery/thumbs_Picture-365.jpg",
-                    "/gallery/thumbs_WhatsApp-Image-2019-11-11-at-1.07.57-PM.jpg",
-                    "/gallery/thumbs_WhatsApp-Image-2019-11-11-at-1.08.31-PM-1.jpg",
-                    "/gallery/thumbs_gallery1.jpg",
-                    "/gallery/thumbs_gallery2.jpg",
-                    "/gallery/thumbs_gallery3.jpg",
-                    "/gallery/thumbs_gallery4.jpg",
-                    "/gallery/thumbs_gallery5.jpg",
-                    "/gallery/thumbs_gallery6.jpg",
-                    "/gallery/thumbs_work-pabitra7.jpg",
-                    "/gallery/thumbs_work-pabitra9.jpg",
+                    "/images/gallery/pabitra/thumbs_IMAG0435.jpg",
+                    "/images/gallery/pabitra/thumbs_IMAG0437.jpg",
+                    "/images/gallery/pabitra/thumbs_IMAG0702.jpg",
+                    "/images/gallery/pabitra/thumbs_IMAG0705.jpg",
+                    "/images/gallery/pabitra/thumbs_IMAG0706-2.jpg",
+                    "/images/gallery/pabitra/thumbs_IMAG0706.jpg",
+                    "/images/gallery/pabitra/thumbs_IMG-20180109-WA0000.jpg",
+                    "/images/gallery/pabitra/thumbs_Picture-365.jpg",
+                    "/images/gallery/pabitra/thumbs_WhatsApp-Image-2019-11-11-at-1.07.57-PM.jpg",
+                    "/images/gallery/pabitra/thumbs_WhatsApp-Image-2019-11-11-at-1.08.31-PM-1.jpg",
+                    "/images/gallery/pabitra/thumbs_gallery1.jpg",
+                    "/images/gallery/pabitra/thumbs_gallery2.jpg",
+                    "/images/gallery/pabitra/thumbs_gallery3.jpg",
+                    "/images/gallery/pabitra/thumbs_gallery4.jpg",
+                    "/images/gallery/pabitra/thumbs_gallery5.jpg",
+                    "/images/gallery/pabitra/thumbs_gallery6.jpg",
+                    "/images/gallery/pabitra/thumbs_work-pabitra7.jpg",
+                    "/images/gallery/pabitra/thumbs_work-pabitra9.jpg",
                   ].map((src, idx) => (
                     <div key={idx} className="break-inside-avoid relative rounded-xl overflow-hidden bg-gray-100 border border-gray-100">
                       <img src={src} alt={`Project Gallery ${idx + 1}`} className="w-full h-auto object-cover" loading="lazy" />
