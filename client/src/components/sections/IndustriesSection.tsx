@@ -59,12 +59,12 @@ export function IndustriesSection() {
       {/* Diagonal Brand Watermark */}
       <div
         aria-hidden="true"
-        className="pointer-events-none select-none absolute inset-0 z-0 flex items-center justify-center overflow-hidden"
+        className="pointer-events-none select-none absolute inset-0 z-0 flex items-center justify-center xl:justify-start overflow-hidden"
       >
         <img
-          src="/images/brand/pabitra-groups-watermark.png"
+          src="/images/brand/favicon.png"
           alt=""
-          className="w-[620px] sm:w-[820px] xl:w-[1050px] max-w-none opacity-[0.065] -rotate-[22deg] object-contain"
+          className="w-[360px] sm:w-[480px] xl:w-[580px] xl:ml-8 opacity-[0.055] -rotate-[18deg] object-contain"
         />
       </div>
       
