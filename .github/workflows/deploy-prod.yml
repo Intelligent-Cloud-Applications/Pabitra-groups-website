@@ -11,6 +11,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
+  AWS_REGION: us-east-1
   S3_BUCKET: pabitragroups.com
   CLOUDFRONT_DISTRIBUTION_ID: E3TNIVLCIOYK6T
   SITE_URL: https://pabitragroups.com
@@ -47,7 +48,7 @@ jobs:
         with:
           aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          aws-region: ${{ secrets.AWS_REGION }}
+          aws-region: ${{ env.AWS_REGION }}
 
       - name: Sync static files to S3
         run: |
