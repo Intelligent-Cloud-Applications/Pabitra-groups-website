@@ -59,12 +59,12 @@ export function IndustriesSection() {
       {/* Diagonal Brand Watermark */}
       <div
         aria-hidden="true"
-        className="pointer-events-none select-none absolute inset-0 z-0 flex items-center justify-center xl:justify-start overflow-hidden"
+        className="pointer-events-none select-none absolute inset-0 z-0 flex items-center justify-center overflow-hidden"
       >
         <img
-          src="/images/brand/favicon.png"
+          src="/images/brand/pabitra-groups-watermark.png"
           alt=""
-          className="w-[360px] sm:w-[480px] xl:w-[580px] xl:ml-8 opacity-[0.055] -rotate-[18deg] object-contain"
+          className="w-[620px] sm:w-[820px] xl:w-[1050px] max-w-none opacity-[0.065] -rotate-[22deg] object-contain"
         />
       </div>
       
@@ -100,7 +100,7 @@ export function IndustriesSection() {
               {/* Division Highlights */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4 border-t border-gray-200/80 pt-6 mb-8 max-w-lg">
                 {[
-                  { label: "Turnkey EPC & Substations", icon: Zap },
+                  { label: "Power Infrastructure Projects", icon: Zap },
                   { label: "Transformers & Switchgear", icon: Settings },
                   { label: "ISO 9001:2015 PSC Poles", icon: ShieldCheck },
                   { label: "Hotels, Conventions & Resorts", icon: Building2 }
