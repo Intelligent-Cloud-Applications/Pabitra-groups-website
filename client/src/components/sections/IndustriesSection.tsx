@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, Users, Award } from "lucide-react";
+import { ArrowRight, ExternalLink, Users, Award, CheckCircle2 } from "lucide-react";
 import { Link } from "wouter";
 import { Reveal } from "../ui/Reveal";
 
@@ -57,30 +57,52 @@ export function IndustriesSection() {
       <div className="absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:32px_32px] opacity-70 z-0"></div>
       
       <div className="container relative z-10">
-        <div className="grid grid-cols-1 xl:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-12 lg:gap-10 items-stretch">
           
           {/* Left Column: Text & Stats */}
-          <Reveal className="xl:col-span-5 flex flex-col justify-center h-full pt-10">
-            <div className="mb-2 flex items-center gap-4">
-              <div className="w-8 h-px bg-[#f97316]"></div>
-              <span className="text-[#f97316] font-bold tracking-widest text-xs uppercase">OUR GROUP</span>
+          <Reveal className="xl:col-span-5 flex flex-col justify-between h-full pt-4 xl:pt-0">
+            <div>
+              <div className="mb-2 flex items-center gap-4">
+                <div className="w-8 h-px bg-[#f97316]"></div>
+                <span className="text-[#f97316] font-bold tracking-widest text-xs uppercase">OUR GROUP</span>
+              </div>
+              
+              <h2 className="text-[3.5rem] md:text-7xl font-extrabold text-[#f97316] leading-[1.1] mb-6 tracking-tight">
+                Our<br/>Industries
+              </h2>
+              
+              <div className="flex gap-2 mb-8">
+                 <div className="w-12 h-1 bg-[#f97316] rounded-full"></div>
+                 <div className="w-3 h-1 bg-[#f97316] rounded-full"></div>
+              </div>
+              
+              <div className="space-y-4 mb-8 max-w-lg">
+                <p className="text-gray-800 font-medium text-[15px] leading-relaxed">
+                  Driven by expertise and powered by innovation, Pabitra Groups brings together specialized companies delivering end-to-end electrical engineering, power infrastructure, and modern hospitality across Odisha and India.
+                </p>
+                <p className="text-gray-700 font-medium text-[14px] leading-relaxed">
+                  From turnkey 11kV/33kV substation EPC execution, ISO 9001:2015 certified PSC pole manufacturing, and precision transformers &amp; switchgear to premium hotels, conventions, and resorts—each division operates with shared accountability, strict quality standards, and a commitment to lasting performance.
+                </p>
+              </div>
+
+              {/* Division Highlights */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8 max-w-lg">
+                {[
+                  "Turnkey EPC & Substations",
+                  "Transformers & Switchgear",
+                  "ISO 9001:2015 PSC Poles",
+                  "Hotels, Conventions & Resorts"
+                ].map((item) => (
+                  <div key={item} className="flex items-center gap-2.5 bg-white/80 border border-gray-200/80 rounded-xl px-3.5 py-2.5 shadow-xs">
+                    <CheckCircle2 size={16} className="text-[#f97316] shrink-0" />
+                    <span className="text-xs font-bold text-gray-800 tracking-wide">{item}</span>
+                  </div>
+                ))}
+              </div>
             </div>
-            
-            <h2 className="text-[3.5rem] md:text-7xl font-extrabold text-[#f97316] leading-[1.1] mb-6 tracking-tight">
-              Our<br/>Industries
-            </h2>
-            
-            <div className="flex gap-2 mb-8">
-               <div className="w-12 h-1 bg-[#f97316] rounded-full"></div>
-               <div className="w-3 h-1 bg-[#f97316] rounded-full"></div>
-            </div>
-            
-            <p className="text-gray-800 font-medium text-[15px] leading-relaxed mb-10 max-w-md">
-              Driven by expertise. Powered by innovation. Delivering end-to-end electrical solutions that build a stronger tomorrow.
-            </p>
             
             {/* Floating Stats Card */}
-            <div className="mt-10 lg:mt-16 bg-white rounded-2xl shadow-[0_12px_40px_rgb(0,0,0,0.06)] p-7 inline-flex flex-col sm:flex-row gap-8 max-w-max border border-gray-100 relative">
+            <div className="mt-4 bg-white rounded-2xl shadow-[0_12px_40px_rgb(0,0,0,0.06)] p-7 inline-flex flex-col sm:flex-row gap-8 max-w-max border border-gray-100 relative">
                <div className="flex items-center gap-4">
                   <div className="w-12 h-12 bg-orange-50 text-[#f97316] rounded-full flex items-center justify-center">
                     <Users size={22} />
@@ -106,7 +128,7 @@ export function IndustriesSection() {
           </Reveal>
 
           {/* Right Column: Cards */}
-          <div className="xl:col-span-7 flex flex-col gap-6 relative z-10 pt-10 xl:pt-0">
+          <div className="xl:col-span-7 flex flex-col justify-between gap-6 relative z-10 pt-8 xl:pt-0">
             {industries.map((ind, idx) => (
               <Reveal key={ind.id} delay={idx * 0.1}>
               <div className="group bg-white rounded-[24px] p-6 shadow-md border border-gray-200 flex flex-col sm:flex-row gap-6 transition-transform hover:-translate-y-1 hover:shadow-lg duration-300">
